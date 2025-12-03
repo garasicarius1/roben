@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio</title>
+  <meta name="description" content="A simple, intriguing single-page portfolio." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- Added for social icons -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="portfolio">
+
+      <div class="profile">
+        <div class="photo">
+            <img src="Me.jpg" alt="Profile picture of Carl" class="profile-img">
+            </div>
+        <div class="name">Carl </div>
+        <div class="role">Frontend Developer • Designer • Backend Developer</div>
+        <div class="meta">
+          <div class="pill">HTML</div>
+          <div class="pill">CSS</div>
+          <div class="pill">JS</div>
+          <div class="pill">Lover boy</div>
+        </div>       
+        <div class="social-icons">
+          <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Twitter" class="social-icon"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div style="margin-top:auto;width:100%;">
+          <button class="btn" onclick="downloadResume()">Download Resume</button>
+          <button class="ghost" onclick="toggleTheme()">Toggle Theme</button>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="hero">
+          <div>          
+            <div class="headline" id="typewriter"></div>
+            <div class="summary">Hi!, I'm Carl a developing programmer with experience in HTML, CSS, JavaScript, Java, and C#. I’m still learning and not a master yet, but I’m committed to improving and mastering each skill. I’m currently focused on frontend development while also exploring the growing world of AI.  </div>
+          </div>
+          <div class="actions">
+            <button class="btn" onclick="openContact()">Contact</button>
+            <button class="ghost" onclick="openProjects()">See Projects</button>
+          </div>
+        </div>
+
+        <div class="projects" id="projects">
+
+          <article class="proj">
+            <div class="preview">
+              <img src="Capture2.png" alt="Analytics Dashboard Chart Example" class="dashboard-img">
+            </div>
+            <h4>Laboratory System</h4>
+            <p>Clean data visuals with an emphasis on hierarchy.</p>
+            <div class="tag">Lab / Flow</div>
+          </article>
+
+          <article class="proj">
+            <div class="preview">
+              <img src="Capture1.PNG" alt="Analytics Dashboard Chart Example" class="dashboard-img">
+            </div>
+            <h4>Form Capture</h4>
+            <p>Minimal, easy-to-scan input fields.</p>
+            <div class="tag">Form / Logic</div>
+          </article>
+
+          <article class="proj">
+            <div class="preview">
+              <img src="Capture.PNG" alt="Landing Page Hero Banner Example" class="landing-img">
+            </div>
+            <h4>Calender Input</h4>
+            <p>Simple, easy-to-read date picker.</p>
+            <div class="tag">Data / Control</div>
+          </article>
+
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:13px">Philippines Christan University</div>
+      </div>
+
+      <div class="accent-dot one" aria-hidden="true"></div>
+      <div class="accent-dot two" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
